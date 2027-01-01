@@ -1,5 +1,3 @@
+# This site is in private review and should not be indexed.
 User-agent: *
-Allow: /
-
-# Replace the domain below with the site's real public URL before going live.
-Sitemap: https://REPLACE-WITH-YOUR-DOMAIN/sitemap.xml
+Disallow: /
