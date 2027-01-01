@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://REPLACE-WITH-YOUR-DOMAIN/ with the site's real public URL before going live. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/</loc><lastmod>2026-12-28</lastmod><priority>1.0</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/overview.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/curriculum.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/teaching.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/admissions.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/faculty.html</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/research.html</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/students.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/news.html</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/contact.html</loc><lastmod>2026-12-28</lastmod><priority>0.6</priority></url>
+</urlset>
